@@ -12,6 +12,19 @@ p {
 header {
   
 }
+header img {
+  border-radius: 50%;
+  border: 2px solid #3f483c;
+  width: 50px;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  display: inline-block;
+}
 
 h1 {
   
@@ -26,11 +39,11 @@ h3 {
 }
 
 a {
-  
+  text-decoration: none;
 }
 
 a:hover {
-  
+  color: black;
 }
 
 .container {
