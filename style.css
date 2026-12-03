@@ -11,21 +11,27 @@ p {
 }
 
 header {
-  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
 }
+
 header img {
   border-radius: 50%;
   border: 2px solid #3f483c;
   width: 50px;
-  padding: 10px;
 }
 
-ul {
+header ul {
   list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
-li {
+header li {
   display: inline-block;
+  margin-left: 25px;
 }
 
 h1 {
@@ -53,6 +59,12 @@ a {
 
 a:hover {
   color: black;
+}
+
+.main-container,
+.narrow-box,
+.card {
+  box-sizing: border-box;
 }
 
 .main-container {
