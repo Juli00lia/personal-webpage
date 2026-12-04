@@ -15,6 +15,12 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 20px 0;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.25);
+  margin-bottom: 40px;
+}
+
+header h3 {
+  line-height: 0.8;
 }
 
 header img {
@@ -49,16 +55,38 @@ h2 {
 
 h3 {
   font-family: "Caveat Brush", cursive;
-  font-size: 2em;
+  font-size: 2.2em;
   text-align: center;
 }
 
-a {
+nav a, nav a:visited {
   text-decoration: none;
+  color: black;
+  transition: color 0.4s ease;
+  font-weight: 700;
+  letter-spacing: 1.5px;
 }
 
-a:hover {
+nav a:hover {
+  color: #E09F3E;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.brand a {
+  text-decoration: none;
   color: black;
+  transition: color 0.4s ease;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.brand a:hover {
+  color: #E09F3E;
 }
 
 .main-container,
