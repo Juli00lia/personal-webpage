@@ -10,6 +10,10 @@ p {
   font-family: "DM Sans", sans-serif; 
 }
 
+.intro-box p {
+  text-align: center;
+}
+
 header {
   display: flex;
   justify-content: space-between;
@@ -196,4 +200,72 @@ nav a.active:visited {
 .hero-box:hover h1 {
   color: #F4F1DE;
   transform: translateY(-4px);
+}
+
+/* introducing animal cards */
+.animal-grid {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  gap: 30px;
+  margin-top: 30px;
+  padding-bottom: 60px;
+}
+
+.animal-card {
+  box-sizing: border-box;
+  background-color: #F4F1DE;
+  color: #1B261D;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.animal-card:hover {
+  transform: translateY(-6px);
+}
+
+.animal-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+.animal-card h3 {
+  text-align: left;
+  color: #2E6F40;
+  margin: 12px 0 4px 0;
+  font-size: 2.5em;
+}
+
+.scientific-name {
+  font-style: italic;
+  color: rgba(27, 38, 29, 0.7);
+  font-size: 0.9em;
+}
+
+.status-badge {
+  display: inline-block;
+  color: #F4F1DE;
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.75em;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  margin-top: 16px;
+}
+
+.status-badge.critical {
+  background-color: #984447;
+}
+
+.status-badge.endangered {
+  background-color: #B85028;
+}
+
+.status-badge.vulnerable {
+  background-color: #9E6B1E;
 }
