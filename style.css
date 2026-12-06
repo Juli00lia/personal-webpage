@@ -14,19 +14,30 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px 0;
+  padding: 15px 30px;
   border-bottom: 4px solid rgba(255, 255, 255, 0.25);
-  margin-bottom: 40px;
+  background-color: #F4F1DE;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  margin-top: 25px;
+  margin-bottom: 30px;
 }
 
 header h3 {
   line-height: 0.8;
+  margin: 0;
 }
 
 header img {
   border-radius: 50%;
   border: 2px solid #3f483c;
   width: 50px;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+header img:hover {
+  transform: rotate(-8deg) scale(1.05);
 }
 
 header ul {
@@ -67,15 +78,20 @@ h3 {
 }
 
 nav a, nav a:visited {
-  text-decoration: none;
-  color: black;
-  transition: color 0.4s ease;
+  font-family: "DM Sans", sans-serif;
   font-weight: 700;
+  text-decoration: none;
+  color: #2E6F40;
+  transition: color 0.4s ease;
   letter-spacing: 1.5px;
+  padding: 10px 18px;
+  border-radius: 25px;
+  transition: background-color 0.4s ease, color 0.3s ease;
 }
 
 nav a:hover {
-  color: #E09F3E;
+  background-color: #2E6F40;
+  color: #F4F1DE;
 }
 
 .brand {
@@ -84,16 +100,14 @@ nav a:hover {
   gap: 15px;
 }
 
-.brand a {
+.brand a, .brand a:visited {
   text-decoration: none;
-  color: black;
+  color: #2E6F40;
   transition: color 0.4s ease;
-  font-weight: 700;
-  letter-spacing: 1.5px;
 }
 
 .brand a:hover {
-  color: #E09F3E;
+  color: #984447;
 }
 
 .main-container,
@@ -123,6 +137,13 @@ nav a:hover {
   border: 1px solid black;
 }
 
+nav a.active, 
+nav a.active:visited {
+  background-color: #984447; 
+  color: #F4F1DE;
+}
+
+/* fancy interactive intro background with tiger pic */
 .card, .intro-box {
   background-color: #F4F1DE;
   color: #1B261D;
