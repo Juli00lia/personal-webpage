@@ -249,7 +249,6 @@ the rest of customizations (colours, borders, padding, etc.) were made by me */
 }
 
 .scientific-name {
-  font-style: italic;
   color: rgba(27, 38, 29, 0.7);
   font-size: 0.9em;
 }
