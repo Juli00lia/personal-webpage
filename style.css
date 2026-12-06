@@ -147,7 +147,17 @@ nav a.active:visited {
   color: #F4F1DE;
 }
 
-/* fancy interactive intro background with tiger pic */
+/* fancy interactive intro background with tiger pic 
+NOTE: majority was made using AI (ChatGPT) prompt on AI disclosure pdf.
+- gradients
+- scaling
+- box-shadow
+- transition
+- opacity
+- overflow
+- cursor
+- :before
+the rest of customizations (colours, borders, padding, etc.) were made by me */
 .card, .intro-box {
   background-color: #F4F1DE;
   color: #1B261D;
@@ -178,7 +188,6 @@ nav a.active:visited {
   opacity: 0;
   transform: scale(1.05);
   transition: opacity 0.5s ease, transform 0.6s ease;
-  z-index: 1;
 }
 
 .hero-box:hover::before {
@@ -188,7 +197,6 @@ nav a.active:visited {
 
 .hero-box h1 {
   position: relative;
-  z-index: 2;
   font-family: "Anton SC", sans-serif;
   font-size: 7em;
   line-height: 1.05;
