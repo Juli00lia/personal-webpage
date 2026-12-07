@@ -118,6 +118,7 @@ nav a:hover {
 .narrow-box,
 .card {
   box-sizing: border-box;
+  text-decoration: none;
 }
 
 .main-container {
@@ -275,4 +276,27 @@ the rest of customizations (colours, borders, padding, etc.) were made by me */
 
 .status-badge.vulnerable {
   background-color: #9E6B1E;
+}
+
+/* continent intro */
+.continent-card {
+  color: #2E6F40;
+  transition: background-color 0.4s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.continent-card h3,
+.continent-card p {
+  transition: color 0.3s ease;
+}
+
+.continent-card:hover h3,
+.continent-card:hover p {
+  color: #F4F1DE;
+}
+
+.continent-card:hover {
+  background-color: #1B261D;
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.5s ease, color 0.3s ease;
 }
