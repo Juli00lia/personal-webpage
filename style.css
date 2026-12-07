@@ -183,7 +183,7 @@ the rest of customizations (colours, borders, padding, etc.) were made by me */
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("tiger.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("images/tiger.jpg");
   background-size: cover;
   background-position: center 25%;
   opacity: 0;
