@@ -98,6 +98,23 @@ nav a:hover {
   color: #F4F1DE;
 }
 
+footer {
+  background: #F4F1DE;
+  padding: 0 20px;
+  border-radius: 20px;
+  border: 1px solid black;
+  margin: 50px 0 50px 0;
+}
+
+footer p {
+  text-align: center;
+}
+
+footer a {
+  text-decoration: none;
+  color: #984447;
+}
+
 .brand {
   display: flex;
   align-items: center;
@@ -140,6 +157,7 @@ nav a:hover {
   flex: 1;
   padding: 20px;
   border: 1px solid black;
+  line-height: 1.6;
 }
 
 nav a.active, 
@@ -299,4 +317,15 @@ the rest of customizations (colours, borders, padding, etc.) were made by me */
   transform: translateY(-6px);
   box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
   transition: background-color 0.5s ease, color 0.3s ease;
+}
+
+.card-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: #984447;
+  transition: color 0.3s ease;
+}
+
+.continent-card:hover .card-link {
+  color: #F4F1DE;
 }
