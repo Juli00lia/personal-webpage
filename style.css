@@ -72,7 +72,7 @@ h2 {
   font-family: "DM Sans", sans-serif;
   font-size: 4em;
   text-align: center;
-  color: #D4F2DB;
+  color: #F2C14E;
 }
 
 h3 {
@@ -100,9 +100,8 @@ nav a:hover {
 
 footer {
   background: #F4F1DE;
-  padding: 0 20px;
+  padding: 4px 20px;
   border-radius: 20px;
-  border: 1px solid black;
   margin: 50px 0 50px 0;
 }
 
@@ -156,7 +155,6 @@ footer a {
 .card {
   flex: 1;
   padding: 20px;
-  border: 1px solid black;
   line-height: 1.6;
 }
 
